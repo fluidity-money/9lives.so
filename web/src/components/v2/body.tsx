@@ -168,7 +168,7 @@ export default function SimpleBody({
         isOpen={isBuyDialogOpen}
         setIsOpen={setIsBuyDialogOpen}
         displayClose={false}
-        boxContainerClass="md:max-w-screen max-w-[400px]"
+        boxContainerClass="max-w-[400px]"
       >
         <SimpleBuyDialog
           closeDialog={() => setIsBuyDialogOpen(false)}
